@@ -1,0 +1,28 @@
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# ---- 环境变量与密钥 ----
+.env
+.env.local
+.env.*.local
+!.env.example
+agent-service/.env
+
+# ---- 前端 ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ---- 依赖与数据 ----
+deploy/milvus/
+deploy/postgres/
+deploy/*/volumes/
+notebooks/*/resources/
+*.log
+.DS_Store
